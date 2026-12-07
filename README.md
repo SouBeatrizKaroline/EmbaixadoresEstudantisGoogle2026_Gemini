@@ -315,7 +315,7 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 | 21–23/10/2026 | ✨ Semana 9 | Mapa de Habilidades e Competências · Reflexão compartilhada | ✅ |
 | 23/10/2026 | ✨ Semana 9 | Link do jogo do hackathon compartilhado | 🎮 Demo pública |
 | 23/10/2026 | ✨ Semana 9 | Arte educativa sobre ideação com Gemini | 📝 Material preparado; publicação não confirmada |
-| até 25/10/2026 | ✨ Semana 9 | Check-out semanal | 📝 Envio não confirmado |
+| até 25/10/2026 | ✨ Semana 9 | Fechamento semanal | 📝 Envio não confirmado |
 | 27–28/10/2026 | Semana 10 | ☕ Julia Harnisch · Aprender criando e usar IA com senso crítico | ✅ Registro compartilhado |
 | 01/11/2026 | Semana 10 | 🗣️ Apresentação narrativa, bio e inteligência de público compartilhadas | ✅ Registro compartilhado |
 | 08/11/2026 | Semana 11 | 💡 Ghost Route em cinco slides · Processo compartilhado | ✅ Registro compartilhado |
@@ -2783,7 +2783,7 @@ Comparei três abordagens, combinei aprendizados no TURNO e usei PARTS para apro
 
 > **Explorar quando ainda preciso descobrir caminhos; direcionar quando já tenho uma intenção mais definida. Comparar e revisar os resultados faz parte dos dois momentos.**
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 Em 25/09, registrei o envio do check-out. O prazo informado para essa semana era **27/09/2026, às 23h59, no horário de Brasília**.
 
@@ -3114,7 +3114,7 @@ A semana foi dedicada a conversar, refletir sobre a jornada e planejar uma exper
 
 Uma conversa pode começar com uma intenção e ganhar forma aos poucos. Para o encontro sobre programação de jogos, pequenas etapas, prática e troca de soluções ajudaram a tornar a proposta mais bem estruturada.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 Em 10/10, confirmei no grupo que fiz o check-out e lembrei os colegas do prazo: 11/10/2026, às 23h59, no horário de Brasília.
 
@@ -3489,13 +3489,13 @@ Vejo a IA como ferramenta que precisa de direção, revisão e senso crítico hu
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 10</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 Reconhecer minhas experiências é uma etapa; comunicar seu valor com clareza e adequação ao público é outra. A apresentação e a reflexão foram compartilhadas em 01/11.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 O desafio previa 25 pontos e o prazo do check-out era 01/11/2026, às 23h59, horário de Brasília. As mensagens não confirmam o envio do formulário, a pontuação recebida ou uma publicação nas redes.
 
@@ -3582,13 +3582,13 @@ A Masterclass com Creator #03, com Giulia Bordignon, estava marcada para 06/11, 
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 11</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 O mapa de competências da Semana 9 virou narrativa pessoal na Semana 10 e, agora, ajudou a comunicar uma proposta de projeto. Estruturar a história também ajuda a explicar o apoio que procuro.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 O desafio previa 25 pontos. O prazo informado era 08/11/2026, às 23h59, horário de Brasília. O compartilhamento está registrado; o envio do formulário, publicações externas e reuniões com possíveis parceiros não estão confirmados.
 
@@ -3772,13 +3772,13 @@ A ideia de seguir tentando e ajustar a rota aparece tanto nessa reflexão quanto
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 12</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 Revisitar produções e conversas me ajuda a reconhecer aprendizados concretos e encontrar uma forma criativa de compartilhá-los. Uso IA como apoio e preservo meu papel nas escolhas e ajustes.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 A seleção, a reflexão e a letra foram compartilhadas em 15/11. O desafio previa 25 pontos e o prazo informado para o check-out era 15/11/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação não estão confirmados.
 
@@ -3868,13 +3868,13 @@ O foco era compartilhar estratégias úteis e adaptáveis. Meu exemplo compartil
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 13</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 Compartilhar um prompt é mais útil quando explico o problema que ele resolve, as informações necessárias e como adaptá-lo. O mesmo raciocínio pode apoiar hackathons, estudos e trabalhos freelancer.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 A dica foi compartilhada em 22/11. O desafio previa 25 pontos e o prazo informado para o check-out era 22/11/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação recebida não estão confirmados.
 
@@ -3978,13 +3978,13 @@ A reflexão compartilhada e a carta são minhas evidências desta semana. Não h
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 14</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 Curiosidade e iniciativa ajudam a abrir caminhos. Autogestão me ajuda a escolher quais caminhos seguir e a limitar frentes para transformar exploração em continuidade.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 Compartilhei a reflexão sobre a carta em 29/11. O desafio previa 25 pontos e o prazo informado era 29/11/2026, às 23h59, horário de Brasília. A pontuação e o envio do check-out não estão confirmados.
 
@@ -4089,13 +4089,13 @@ Encontro em planejamento, com duração prevista de 90 minutos. Data, local e re
 <details open>
 <summary><strong>🏁 Retrospectiva da Semana 15</strong></summary>
 
-### 📝 Envio do check-out não confirmado
+### 📝 Envio do formulário de fechamento não confirmado
 
 ### 🧠 O que levo desta semana
 
 Compartilhar conhecimento começa por compreender quem vai participar. O planejamento precisa combinar objetivos possíveis, prática, recursos e formas de comunicação, deixando claras as decisões ainda pendentes.
 
-### 🏁 Registro da semana
+### 🏁 Fechamento da semana
 
 O resumo e os detalhes do Plano de Voo foram compartilhados em 06/12. O desafio previa 25 pontos e o prazo informado para o check-out era 06/12/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação não estão confirmados.
 
