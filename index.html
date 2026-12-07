@@ -370,6 +370,17 @@
     }
     .cat-toast.show{opacity:1;transform:none}
     .mobile-menu{display:none}
+    main [id]{scroll-margin-top:92px}
+    .music-player{
+      display:grid;grid-template-columns:48px minmax(0,1fr);
+      align-items:center;gap:10px;width:min(100%,420px);margin:10px 0 18px;
+    }
+    .music-cover{
+      display:block;width:48px;height:48px;object-fit:cover;
+      border-radius:9px;background:var(--card-solid);pointer-events:none;
+    }
+    .music-player audio{display:block;width:100%;min-width:0;height:48px}
+
     .hero > *, .grid > *, .link-grid > *, .section-head > *, .summary-title, .mile > span{min-width:0}
     .card,.activity-body,.link-card,.summary-title,.mile,.hero-kicker{overflow-wrap:anywhere}
     .hero-kicker{max-width:100%;flex-wrap:wrap}
@@ -1511,12 +1522,12 @@ Como tenho TEA e TDAH, adaptei o sistema com poucas prioridades por dia, micro-e
             <h4>🚀 Minha criação</h4><p>Minha trilha ganhou energia de abertura de anime com um toque de forró. A letra usa mapas, missões, fases e novas rotas para falar de persistência e adaptação.</p>
             <h4>💬 O trecho que representa minha virada</h4><p>“Se a fase pesa, eu mudo o compasso. / Troco a rota, refaço o traço. / Minha virada acabou de começar!”</p>
             <h4>🎧 Ouvir a música</h4>
-            <div class="media">
-              <video controls preload="metadata" playsinline aria-label="O Céu se Abre em Mim — música da Semana 12">
-                <source src="./assets/semana-12/o-ceu-se-abre-em-mim.mp4" type="video/mp4">
-                Seu navegador não suporta o vídeo. <a href="./assets/semana-12/o-ceu-se-abre-em-mim.mp4">Abrir a música</a>.
-              </video>
-              <a class="cta" href="./assets/semana-12/o-ceu-se-abre-em-mim.mp4" target="_blank" rel="noopener">🎶 Abrir O Céu se Abre em Mim</a>
+            <div class="music-player">
+              <video class="music-cover" src="./assets/semana-12/o-ceu-se-abre-em-mim.mp4#t=0.1" preload="metadata" muted playsinline aria-hidden="true" disablepictureinpicture></video>
+              <audio controls preload="metadata" aria-label="O Céu se Abre em Mim">
+                <source src="./assets/semana-12/o-ceu-se-abre-em-mim.mp4" type="audio/mp4">
+                <a href="./assets/semana-12/o-ceu-se-abre-em-mim.mp4">Abrir O Céu se Abre em Mim</a>
+              </audio>
             </div>
             <h4>📝 Letra completa</h4><div class="response"><p>[Verso 1]<br>Meu mapa se move no sopro do ar,<br>se apaga um caminho, eu volto a traçar.<br>Guardo no peito a próxima missão,<br>danço com o mundo fora do padrão.</p>
 <p>[Pré-refrão]<br>Se a rota se fecha, recalculo o passo,<br>mudo o compasso, redesenho o traço.<br>Conto até três, deixo a noite passar;<br>na batida certa, volto a voar.</p>
