@@ -25,7 +25,7 @@
       --danger:#ff8e9e;
       --radius:26px;
       --radius-sm:16px;
-      --max:none;
+      --max:1400px;
       --gutter:clamp(12px,2vw,40px);
     }
     html[data-theme="light"]{
@@ -91,7 +91,7 @@
       border-bottom:1px solid var(--line);
     }
     .topbar-inner{
-      width:100%; margin:0; padding:12px var(--gutter);
+      width:100%; max-width:var(--max); margin-inline:auto; padding:12px var(--gutter);
       display:flex; gap:12px; align-items:center; justify-content:space-between;
     }
     .brand{
@@ -119,7 +119,7 @@
     .pill-btn{padding:0 14px; display:flex; gap:8px; align-items:center; font-weight:800}
     .icon-btn:hover,.pill-btn:hover{transform:translateY(-2px); border-color:color-mix(in srgb,var(--blue) 52%,var(--line));}
     .hero{
-      width:100%; min-height:calc(100svh - 63px); margin:0;
+      width:100%; max-width:var(--max); min-height:calc(100svh - 63px); margin-inline:auto;
       padding:clamp(32px,7vh,84px) var(--gutter) clamp(28px,5vh,48px);
       display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); gap:34px; align-items:center;
     }
@@ -184,7 +184,7 @@
     .o4{bottom:9%;right:8%;animation:float 5.2s ease-in-out infinite 1.1s}
     @keyframes float{50%{transform:translateY(-10px) rotate(1deg)}}
     .layout{
-      width:100%; margin:0; padding:0 var(--gutter) 70px;
+      width:100%; max-width:var(--max); margin-inline:auto; padding:0 var(--gutter) 70px;
       display:grid; grid-template-columns:clamp(230px,18vw,280px) minmax(0,1fr); gap:clamp(16px,2vw,28px);
     }
     .sidebar{
@@ -359,7 +359,7 @@
     }
     .mile i{font-style:normal}
     .footer{
-      width:100%;margin:0;padding:46px var(--gutter) 70px;text-align:center;color:var(--muted)
+      width:100%; max-width:var(--max); margin-inline:auto; padding:46px var(--gutter) 70px;text-align:center;color:var(--muted)
     }
     .footer h2{color:var(--text);font-size:clamp(2.4rem,7vw,5rem);line-height:.96;margin:.4rem 0 1rem}
     .cat-toast{
