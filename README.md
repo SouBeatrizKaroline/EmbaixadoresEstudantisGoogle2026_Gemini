@@ -3897,7 +3897,7 @@ Uni liderança, inteligência artificial e a simbologia do tarot para refletir s
 <details open>
 <summary><strong>🃏 Desafio — O Louco: A Jornada do Espírito Livre</strong></summary>
 
-### 📅 29/11/2026 · ✅ Reflexão compartilhada · arte fornecida
+### 📅 29/11/2026 · ✅ Reflexão e carta compartilhadas
 
 ### 🎯 O que foi proposto
 
@@ -3908,6 +3908,8 @@ Fazer uma autoavaliação guiada de dez competências de liderança, apoiada em 
 Escolhi unir liderança, IA e a simbologia do tarot. Pedi ao Gemini que analisasse minha trajetória, personalidade, competências, forças e contradições e escolhesse, entre as 78 cartas, aquela que melhor me representava. Sem interferir na escolha, recebi o arcano 0 — O Louco.
 
 ### 🗺️ Minha carta
+
+[![Carta O Louco: uma viajante e um gato entre montanhas e mar, ladeados por pergaminhos com competências e atributos de liderança.](assets/semana-14-o-louco.webp)](assets/semana-14-o-louco.webp)
 
 O Louco — A Jornada do Espírito Livre. A arte mostra uma viajante com um gato, diante de montanhas e do mar, com as competências e atributos distribuídos em pergaminhos. Uso a simbologia como recurso criativo de reflexão sobre liderança.
 
