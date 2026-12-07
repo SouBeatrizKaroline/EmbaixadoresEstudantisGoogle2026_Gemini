@@ -723,7 +723,7 @@ Na segunda, fiz uma apresentação direta.
 
 <div align="center">
 
-<img src="semana00-entrega01-desafio01-quebra-gelo-batman.png" width="720" alt="Imagem criada com Gemini para o quebra-gelo">
+<img src="assets/semana-00/quebra-gelo-batman.png" width="720" alt="Imagem criada com Gemini para o quebra-gelo">
 
 </div>
 
@@ -969,7 +969,7 @@ Criei diferentes versões e figurinhas para que o personagem pudesse aparecer na
 
 <div align="center">
 
-<img src="chibi-01.png" width="720" alt="Chibi, mascote do Team 03">
+<img src="assets/identidade/chibi-01.png" width="720" alt="Chibi, mascote do Team 03">
 
 <br><br>
 
@@ -978,7 +978,7 @@ Criei diferentes versões e figurinhas para que o personagem pudesse aparecer na
 
 <br><br>
 
-<img src="chibi-02.png" width="180" alt="Figurinha do Chibi">
+<img src="assets/identidade/chibi-02.png" width="180" alt="Figurinha do Chibi">
 
 </div>
 
@@ -1451,7 +1451,7 @@ Levar as descobertas para:
 
 <div align="center">
 
-<img src="semana02-entrega01-desafio01-meu-mapa-de-impacto.png" width="720" alt="Meu Mapa de Impacto">
+<img src="assets/semana-02/mapa-de-impacto.png" width="720" alt="Meu Mapa de Impacto">
 
 </div>
 
@@ -2121,7 +2121,7 @@ por exemplo...
 
 <div align="center">
 
-<img src="semana03-entrega01-desafio02-transforme-seu-desafio.png"
+<img src="assets/semana-03/transforme-seu-desafio.png"
      width="900"
      alt="Chibi e o Novelo do Raciocínio">
 
@@ -3302,7 +3302,7 @@ Organizamos o trabalho por etapas. Durante o código, combinávamos quem estava 
 
 ### 🗺️ Meu mapa visual
 
-![Mapa de habilidades e competências — Semana 9](assets/semana-9-mapa-habilidades.svg)
+![Mapa de habilidades e competências — Semana 9](assets/semana-09/mapa-de-habilidades.svg)
 
 ### 💬 Minha reflexão
 
@@ -3668,7 +3668,7 @@ Minha trilha ganhou energia de abertura de anime com um toque de forró. A letra
 
 ### 🎧 Ouvir a música
 
-[🎶 Ouvir O Céu se Abre em Mim](https://soubeatrizkaroline.github.io/EmbaixadoresEstudantisGoogle2026_Gemini/assets/o-ceu-se-abre-em-mim.mp4)
+[🎶 Ouvir O Céu se Abre em Mim](https://soubeatrizkaroline.github.io/EmbaixadoresEstudantisGoogle2026_Gemini/assets/semana-12/o-ceu-se-abre-em-mim.mp4)
 
 A letra completa está abaixo para acompanhar e cantar.
 
@@ -3909,7 +3909,7 @@ Escolhi unir liderança, IA e a simbologia do tarot. Pedi ao Gemini que analisas
 
 ### 🗺️ Minha carta
 
-[![Carta O Louco: uma viajante e um gato entre montanhas e mar, ladeados por pergaminhos com competências e atributos de liderança.](assets/semana-14-o-louco.webp)](assets/semana-14-o-louco.webp)
+[![Carta O Louco: uma viajante e um gato entre montanhas e mar, ladeados por pergaminhos com competências e atributos de liderança.](assets/semana-14/o-louco.webp)](assets/semana-14/o-louco.webp)
 
 O Louco — A Jornada do Espírito Livre. A arte mostra uma viajante com um gato, diante de montanhas e do mar, com as competências e atributos distribuídos em pergaminhos. Uso a simbologia como recurso criativo de reflexão sobre liderança.
 
