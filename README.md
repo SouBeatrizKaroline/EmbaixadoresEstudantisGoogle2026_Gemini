@@ -320,7 +320,7 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 | 01/11/2026 | Semana 10 | 🗣️ Apresentação narrativa, bio e inteligência de público compartilhadas | ✅ Registro compartilhado |
 | 08/11/2026 | Semana 11 | 💡 Ghost Route em cinco slides · Processo compartilhado | ✅ Registro compartilhado |
 | 13/11/2026 | Semana 12 | ☕ Giovana Ventre · Persistência e possibilidades de carreira | ✅ Registro compartilhado |
-| 15/11/2026 | Semana 12 | 🎵 5–4–3–2–1 e letra de O Céu se Abre em Mim · Áudio a incluir | 🎧 Áudio a incluir |
+| 15/11/2026 | Semana 12 | 🎵 5–4–3–2–1 · Música e letra de O Céu se Abre em Mim | 🎶 Reprodução disponível |
 | 22/11/2026 | 🎒 Semana 13 | Do briefing ao MVP demonstrável · Dica compartilhada | ✅ Registro compartilhado |
 | 29/11/2026 | 🃏 Semana 14 | O Louco · Reflexão sobre forças e autogestão | ✅ Registro compartilhado |
 | 01/12/2026 | ✈️ Semana 15 | Mixer de Ideias · Karaokê, Libras e Gemini | ✅ Registro compartilhado |
@@ -3652,7 +3652,7 @@ Compartilhei a seleção e a reflexão que acompanham a música. O mapa completo
 <details open>
 <summary><strong>🎶 Desafio — O Céu se Abre em Mim</strong></summary>
 
-### 📅 15/11/2026 · 🎵 Letra compartilhada · áudio a incluir
+### 📅 15/11/2026 · 🎵 Música e letra disponíveis
 
 ### 🎯 O que foi proposto
 
@@ -3668,7 +3668,9 @@ Minha trilha ganhou energia de abertura de anime com um toque de forró. A letra
 
 ### 🎧 Ouvir a música
 
-O arquivo de áudio será incluído aqui quando enviado. A letra já pode ser lida abaixo.
+[🎶 Ouvir O Céu se Abre em Mim](https://soubeatrizkaroline.github.io/EmbaixadoresEstudantisGoogle2026_Gemini/assets/o-ceu-se-abre-em-mim.mp4)
+
+A letra completa está abaixo para acompanhar e cantar.
 
 ### 📝 Letra completa
 
@@ -3782,7 +3784,7 @@ A seleção, a reflexão e a letra foram compartilhadas em 15/11. O desafio prev
 
 ### 📂 Próximo registro
 
-Incluir o arquivo da música para permitir a escuta no portfólio. Publicação nas redes e realização de grupo de estudos não estão confirmadas nestes materiais.
+A música está disponível para ouvir nesta página. Publicação nas redes e realização de grupo de estudos não estão confirmadas nestes materiais.
 
 [⬆️ Voltar ao sumário](#sumario)
 
@@ -4113,129 +4115,38 @@ A jornada também transbordou das atividades do programa para projetos próprios
 
 ### Projetos premiados
 
-O Gemini apoiou a pesquisa, a análise de possibilidades e a identificação de questões a validar nesses projetos.
+| Projeto | Descrição | Apoio do Gemini | Reconhecimento |
+| --- | --- | --- | --- |
+| [🌕 Aqua Lunar](https://soubeatrizkaroline.github.io/SpaceMiningChallenge2026_AquaLunar/) | Proposta de uso do gelo lunar para produzir oxigênio e hidrogênio. | Pesquisa, análise de hipóteses e identificação do que precisava de validação. | 🥇 1º lugar · Space Mining Challenge Brasil 2026 |
+| [🎮 Capiba Quest](https://capibaquestgame.vercel.app/) | Jogo de exploração cultural pelo Recife Antigo, com uma capivara. | Estruturação do projeto e apoio a alguns recursos. | 🥈 2º lugar · Ideathon P&D Design 2026 |
+| [🚢 Ghost Route: Quantum Rescue Game](https://ghostroutegame.vercel.app/) | Jogo de resgate marítimo que explora sensores quânticos e navegação sob incerteza. | Pesquisa de conceitos quânticos e organização da apresentação. | 🥇 1º lugar · Núcleo MPC · Qollab × IonQ 2026 |
+| [🎵 QubitMusic](https://qubitmusic.vercel.app/) | Circuitos quânticos aplicados à criação de trilhas sonoras adaptativas. | Pesquisa e análise de conceitos e possibilidades. | 🏅 Best of Quantum Impact · Núcleo MPC |
+| [📖 Qubit Stories](https://github.com/SouBeatrizKaroline/QollabQuantumHackathon_QubitStories) | Histórias ilustradas e experimentos com Qiskit para aprender computação quântica. | Pesquisa e análise de conceitos e possibilidades. | 🏅 Best of Quantum Unlocked · Núcleo MPC |
+| [🌾 SafraFlux](https://safraflux.soubeatrizkaroline.workers.dev/) | Privacidade financeira e pagamentos no agronegócio com blockchain, Cloak e Zcash. | Pesquisa sobre cripto e blockchain e geração de imagens. | 🏅 Top 10 premiados · Privacy Sprint |
 
-<a id="projeto-aqua-lunar"></a>
+**Ghost Route — outros prêmios no Núcleo MPC:** Most Novel · Most Impact · Best Documentation · Best of Quantum Playground.
 
-#### 🌕 Aqua Lunar
-
-**🥇 1º lugar · Space Mining Challenge Brasil 2026**
-
-Proposta conceitual de aproveitamento de gelo lunar na região de Shackleton para produzir oxigênio (O₂) e hidrogênio (H₂), estudando uma futura cadeia de propelentes e maior autonomia de missões espaciais, com perspectiva de infraestrutura para a exploração de Marte.
-
-**🤖 Gemini:** usei como apoio à pesquisa, à análise de possibilidades e ao levantamento de hipóteses e perguntas de validação. O processo ajudou a organizar o que precisava ser conferido com fontes e o que ainda dependia de testes.
-
-Desenvolvido pela equipe **ST4R**, formada por **Bianca, Monique, Davi e Beatriz**. Equipe vencedora do Space Mining Challenge Brasil 2026, em setembro de 2026.
-
-O projeto inclui um laboratório de simulação. A disponibilidade de gelo recuperável, o local de operação e a viabilidade técnica e econômica ainda precisam de confirmação.
-
-[🌕 Explorar Aqua Lunar](https://soubeatrizkaroline.github.io/SpaceMiningChallenge2026_AquaLunar/) · [💻 Repositório e documentação](https://github.com/SouBeatrizKaroline/SpaceMiningChallenge2026_AquaLunar)
-
-<a id="projeto-capiba-quest"></a>
-
-#### 🎮 Capiba Quest
-
-**🥈 2º lugar · Ideathon P&D Design 2026**
-
-Jogo de exploração cultural pelo Recife Antigo com uma capivara, guias e histórias da cidade. Reúne mapa cultural, passaporte digital e recursos de acessibilidade, como ajustes de contraste e histórias em Libras.
-
-**🤖 Gemini:** Usei recursos do Gemini como apoio para estruturar o projeto e desenvolver alguns recursos.
-
-Idealizado por Beatriz Karoline e desenvolvido pela equipe Os Noobs 2.0: Beatriz Karoline, Daniel Jasmelino e Lucas Alves. A demo foi apresentada à banca no Demoday, durante o REC’n’Play 2026, em 13/11, no Recife (PE).
-
-[🔗 Explorar projeto](https://capibaquestgame.vercel.app/)
-
-<a id="projeto-ghost-route"></a>
-
-#### 🚢 Ghost Route: Quantum Rescue Game
-
-**🥇 1º lugar · Núcleo MPC · Qollab × IonQ 2026**
-
-Jogo educativo de resgate marítimo em cenários de interferência no GPS. Explora sensores quânticos, simulações com Qiskit e navegação sob incerteza, conectando computação quântica, educação e desenvolvimento de jogos.
-
-**🤖 Gemini:** O estudo e a criação de projetos com apoio do Gemini me ajudaram a compreender conceitos quânticos de forma mais prática. Também usei Gemini e Google Slides para estruturar a apresentação do projeto em cinco slides.
-
-Desenvolvido pela equipe QuantGirls: Beatriz Karoline, Daiane Fonseca e Sonia Janara. A premiação corresponde ao Núcleo MPC — Minho, Porto e Coimbra, em Portugal — do Qollab × IonQ Hackathon 2026.
-
-**Outros reconhecimentos no núcleo:** Most Novel · Most Impact · Best Documentation · Best of Quantum Playground.
-
-[🔗 Explorar projeto](https://ghostroutegame.vercel.app/)
-
-<a id="projeto-qubitmusic"></a>
-
-#### 🎵 QubitMusic
-
-**🏅 Best of Quantum Impact · Núcleo MPC**
-
-**🤖 Gemini:** apoio à pesquisa e à análise de conceitos e possibilidades para o projeto.
-
-Projeto que usa circuitos quânticos para gerar trilhas sonoras adaptativas, conectando computação quântica e criação musical.
-
-Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e Coimbra — do Qollab × IonQ Hackathon 2026.
-
-[🔗 Explorar projeto](https://qubitmusic.vercel.app/)
-
-<a id="projeto-qubit-stories"></a>
-
-#### 📖 Qubit Stories
-
-**🏅 Best of Quantum Unlocked · Núcleo MPC**
-
-**🤖 Gemini:** apoio à pesquisa e à análise de conceitos e possibilidades para o projeto.
-
-Histórias ilustradas e experimentos com Qiskit para apresentar conceitos de computação quântica. Os materiais incluem inglês, português do Brasil, português de Portugal e espanhol.
-
-Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e Coimbra — do Qollab × IonQ Hackathon 2026.
-
-[📖 Ver projeto no GitHub](https://github.com/SouBeatrizKaroline/QollabQuantumHackathon_QubitStories)
-
-<a id="projeto-safraflux"></a>
-
-#### 🌾 SafraFlux
-
-**🏅 Top 10 projetos premiados · Privacy Sprint**
-
-Projeto da equipe SheBuilds que integra blockchain, Cloak e Zcash para promover privacidade financeira e pagamentos seguros no agronegócio.
-
-**🤖 Gemini:** Usei o Gemini principalmente para entender melhor cripto e blockchain, pesquisar informações necessárias em diferentes momentos e gerar imagens.
-
-Entre os dez projetos premiados no Privacy Sprint da Superteam Brasil, durante o Colosseum Crypto World’s Fair Hackathon, na Privacy Week: Cloak e Zcash, em outubro de 2026.
-
-[🔗 Explorar projeto](https://safraflux.soubeatrizkaroline.workers.dev/)
+As premiações do Qollab × IonQ correspondem ao Núcleo MPC (Minho, Porto e Coimbra), em Portugal. Aqua Lunar é uma proposta conceitual com hipóteses a validar.
 
 ### Mais projetos da jornada
 
-<a id="projeto-orbitalq"></a>
+| Projeto | Descrição | Apoio do Gemini | Reconhecimento |
+| --- | --- | --- | --- |
+| [🛰️ OrbitalQ](https://orbitalq.streamlit.app/) | Projeto de exploração astronômica para o NASA Space Apps Challenge 2026. | Pesquisa e análise de possibilidades para o projeto. | — |
+| [🤖 Racha AI](https://rachaaiproject.vercel.app/) | Projeto da minha jornada de experimentação com IA. | Apoio à criação do projeto. | — |
+| [🌱 Quintal das Missões](https://quintaldasmissoesproject.vercel.app/) | Experiências de aprendizagem organizadas em missões. | Apoio à criação do projeto. | — |
+| [🤝 EntreNós](https://entrenosproject.vercel.app/) | Protótipo que nasceu do Radar de Oportunidades. | Exploração do problema e estruturação da proposta. | — |
+| [🐱✨ Portfólio da Jornada 2026](https://soubeatrizkaroline.github.io/EmbaixadoresEstudantisGoogle2026_Portfolio/) | Portfólio público para reunir a evolução da minha jornada. | Criação da base com Gemini Canvas. | — |
+| [🗺️ Ancestria](https://ancestriagame.vercel.app/) | Jogo de exploração histórica e educativa em 3D. | Base inicial do desenvolvimento e do código com Gemini Spark. | — |
+| [✨ Lumi Academy](https://lumiacademy.vercel.app/) | Portal com missões de estudo, organização e pensamento crítico. | Apoio à estruturação da experiência de aprendizagem. | — |
+| [🎮 TURNO](https://turnothegame.vercel.app/) | Jogo em construção sobre tempo, estudos, finanças e recuperação. | Ideação, estruturação, mecânicas e level design. | — |
+| [🎮 Madahao](https://madahaogame.vercel.app/) | Projeto de aprendizagem de mandarim em formato de jogo. | Apoio à criação da base do projeto. | — |
+| [🌎 Polyglot RPG](https://polyglotrpggame.vercel.app/) | Projeto de aprendizagem de idiomas em formato RPG. | Apoio à criação da base do projeto. | — |
+| [🔗 Nexos](https://nexosgame.vercel.app/) | Projeto de jogo da minha jornada de experimentação. | Apoio à criação da base do projeto. | — |
+| [🌱 Quintal Quântico](https://quintalquantico.vercel.app/) | Projeto de exploração de conceitos quânticos. | Apoio à criação da base do projeto. | — |
+| [🐱 Mothicat](https://mothicatgame.vercel.app/) | Jogo narrativo com exploração em 3D e memórias em aquarela 2D. | Apoio à criação da base do projeto. | — |
 
-#### 🛰️ OrbitalQ
-
-Projeto desenvolvido para o NASA Space Apps Challenge 2026, na proposta Planet X and SPHEREx (Advanced).
-
-**🤖 Gemini:** Usei o Gemini para pesquisar e analisar possibilidades para o projeto.
-
-Não recebemos premiação. O projeto reúne uma experiência de pesquisa e exploração de possibilidades que quero manter no portfólio.
-
-[🔗 Explorar projeto](https://orbitalq.streamlit.app/)
-
-<div align="center">
-
-| Projeto | Como Gemini aparece | Link |
-|---|---|---|
-| 🤖 **Racha AI** | Projeto que utiliza Gemini | [Abrir](https://rachaaiproject.vercel.app/) |
-| 🌱 **Quintal das Missões** | Projeto que utiliza Gemini | [Abrir](https://quintaldasmissoesproject.vercel.app/) |
-| 🤝 **EntreNós** | Projeto que utiliza Gemini | [Abrir](https://entrenosproject.vercel.app/) |
-| 🐱✨ **Portfólio da Jornada 2026** | Criado com Gemini Canvas | [Abrir](https://soubeatrizkaroline.github.io/EmbaixadoresEstudantisGoogle2026_Portfolio/) |
-| 🔗 **Conecta** | Ecossistema integrado em três partes; o Gemini Canvas apoiou a construção do frontend | [Ver App, API e Analytics](#conecta) |
-| 📚 **Dex's** | Coleção de projetos; base do Anatodex feita utilizando Gemini | [Ver projetos da coleção](#projetos-dexs) |
-| 🗺️ **Ancestria** | Base inicial do desenvolvimento e do código criada utilizando Gemini Spark | [Jogar](https://ancestriagame.vercel.app/) |
-| 🎮 **TURNO** | Iniciado no Desafio #01 da Semana 5; Gemini apoiou a ideação, a estruturação, as mecânicas e o level design | [Acompanhar](https://turnothegame.vercel.app/) |
-| 🎮 **Madahao** | Base do projeto feita utilizando Gemini | [Abrir](https://madahaogame.vercel.app/) |
-| 🌎 **Polyglot RPG** | Base do projeto feita utilizando Gemini | [Abrir](https://polyglotrpggame.vercel.app/) |
-| 🔗 **Nexos** | Base do projeto feita utilizando Gemini | [Abrir](https://nexosgame.vercel.app/) |
-| 🌱 **Quintal Quântico** | Base do projeto feita utilizando Gemini | [Abrir](https://quintalquantico.vercel.app/) |
-| 🐱 **Mothicat** | Base do projeto feita utilizando Gemini | [Jogar](https://mothicatgame.vercel.app/) |
-
-</div>
+O OrbitalQ participou do NASA Space Apps Challenge 2026 e não recebeu premiação.
 
 <a id="projetos-dexs"></a>
 
@@ -4456,7 +4367,7 @@ Minha pergunta também mudou.
 - [x] 💡 Processo de criação dos cinco slides do Ghost Route compartilhado · Semana 11
 - [x] 🗺️ Seleção 5–4–3–2–1 e reflexão compartilhadas · Semana 12
 - [x] 🎶 Letra de O Céu se Abre em Mim compartilhada
-- [ ] 🎧 Áudio de O Céu se Abre em Mim a incluir
+- [x] 🎧 O Céu se Abre em Mim disponível para ouvir
 - [x] 🎒 Dica do briefing ao MVP compartilhada · Semana 13
 - [x] 🃏 Reflexão sobre O Louco e autogestão compartilhada · Semana 14
 - [x] 🎛️ Ideia de karaokê, Libras e Gemini compartilhada · Semana 15
