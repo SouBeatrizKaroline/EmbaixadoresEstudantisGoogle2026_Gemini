@@ -4113,6 +4113,24 @@ A jornada também transbordou das atividades do programa para projetos próprios
 
 ### Projetos premiados
 
+O Gemini apoiou a pesquisa, a análise de possibilidades e a identificação de questões a validar nesses projetos.
+
+<a id="projeto-aqua-lunar"></a>
+
+#### 🌕 Aqua Lunar
+
+**🥇 1º lugar · Space Mining Challenge Brasil 2026**
+
+Proposta conceitual de aproveitamento de gelo lunar na região de Shackleton para produzir oxigênio (O₂) e hidrogênio (H₂), estudando uma futura cadeia de propelentes e maior autonomia de missões espaciais, com perspectiva de infraestrutura para a exploração de Marte.
+
+**🤖 Gemini:** usei como apoio à pesquisa, à análise de possibilidades e ao levantamento de hipóteses e perguntas de validação. O processo ajudou a organizar o que precisava ser conferido com fontes e o que ainda dependia de testes.
+
+Desenvolvido pela equipe **ST4R**, formada por **Bianca, Monique, Davi e Beatriz**. Equipe vencedora do Space Mining Challenge Brasil 2026, em setembro de 2026.
+
+O projeto inclui um laboratório de simulação. A disponibilidade de gelo recuperável, o local de operação e a viabilidade técnica e econômica ainda precisam de confirmação.
+
+[🌕 Explorar Aqua Lunar](https://soubeatrizkaroline.github.io/SpaceMiningChallenge2026_AquaLunar/) · [💻 Repositório e documentação](https://github.com/SouBeatrizKaroline/SpaceMiningChallenge2026_AquaLunar)
+
 <a id="projeto-capiba-quest"></a>
 
 #### 🎮 Capiba Quest
@@ -4149,6 +4167,8 @@ Desenvolvido pela equipe QuantGirls: Beatriz Karoline, Daiane Fonseca e Sonia Ja
 
 **🏅 Best of Quantum Impact · Núcleo MPC**
 
+**🤖 Gemini:** apoio à pesquisa e à análise de conceitos e possibilidades para o projeto.
+
 Projeto que usa circuitos quânticos para gerar trilhas sonoras adaptativas, conectando computação quântica e criação musical.
 
 Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e Coimbra — do Qollab × IonQ Hackathon 2026.
@@ -4160,6 +4180,8 @@ Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e
 #### 📖 Qubit Stories
 
 **🏅 Best of Quantum Unlocked · Núcleo MPC**
+
+**🤖 Gemini:** apoio à pesquisa e à análise de conceitos e possibilidades para o projeto.
 
 Histórias ilustradas e experimentos com Qiskit para apresentar conceitos de computação quântica. Os materiais incluem inglês, português do Brasil, português de Portugal e espanhol.
 
@@ -4440,6 +4462,7 @@ Minha pergunta também mudou.
 - [x] 🎛️ Ideia de karaokê, Libras e Gemini compartilhada · Semana 15
 - [x] ✈️ Plano de Voo compartilhado · Encontro em planejamento
 - [x] 🥈 Capiba Quest · 2º lugar no Ideathon P&D Design 2026
+- [x] 🥇 Aqua Lunar · 1º lugar no Space Mining Challenge Brasil 2026
 
 ---
 
