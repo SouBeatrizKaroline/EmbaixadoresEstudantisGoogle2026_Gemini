@@ -230,6 +230,33 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 </details>
 
 <details>
+<summary><strong>🎒 Semana 13 — Passa essa dica!</strong></summary>
+
+- [🎒 Desafio — Do briefing ao MVP demonstrável](#semana13-dica)
+- [🧠 Flashcards, quizzes e aprendizado guiado](#semana13-estudo)
+- [🏁 Retrospectiva da Semana 13](#semana13-retrospectiva)
+
+</details>
+
+<details>
+<summary><strong>🃏 Semana 14 — Minha carta de liderança</strong></summary>
+
+- [🃏 Desafio — O Louco: A Jornada do Espírito Livre](#semana14-carta)
+- [☕ Conversa com Googler e liderança na prática](#semana14-agenda)
+- [🏁 Retrospectiva da Semana 14](#semana14-retrospectiva)
+
+</details>
+
+<details>
+<summary><strong>✈️ Semana 15 — Meu Plano de Voo</strong></summary>
+
+- [🎛️ Mixer de Ideias — Karaokê, Libras e Gemini](#semana15-mixer)
+- [✈️ Desafio — Do Zero ao Escopo com Gemini](#semana15-plano)
+- [🏁 Retrospectiva da Semana 15](#semana15-retrospectiva)
+
+</details>
+
+<details>
 <summary><strong>✨ Extras da jornada</strong></summary>
 
 - [🤖 Projetos que utilizam Gemini](#projetos-gemini)
@@ -294,6 +321,10 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 | 08/11/2026 | Semana 11 | 💡 Ghost Route em cinco slides · Processo compartilhado | ✅ Registro compartilhado |
 | 13/11/2026 | Semana 12 | ☕ Giovana Ventre · Persistência e possibilidades de carreira | ✅ Registro compartilhado |
 | 15/11/2026 | Semana 12 | 🎵 5–4–3–2–1 e letra de O Céu se Abre em Mim · Áudio a incluir | 🎧 Áudio a incluir |
+| 22/11/2026 | 🎒 Semana 13 | Do briefing ao MVP demonstrável · Dica compartilhada | ✅ Registro compartilhado |
+| 29/11/2026 | 🃏 Semana 14 | O Louco · Reflexão sobre forças e autogestão | ✅ Registro compartilhado |
+| 01/12/2026 | ✈️ Semana 15 | Mixer de Ideias · Karaokê, Libras e Gemini | ✅ Registro compartilhado |
+| 06/12/2026 | ✈️ Semana 15 | Plano de Voo compartilhado · Encontro em planejamento | 📝 Planejamento compartilhado |
 
 ---
 
@@ -3302,7 +3333,6 @@ Depois de finalizar o jogo principal, a equipe usou o tempo restante para criar 
 
 A arte apresenta um guia visual neutro sobre como usar o Gemini para entender um problema, explorar soluções diferentes, comparar benefícios e desafios e planejar um primeiro teste pequeno.
 
-<img src="assets/semana-9-ideacao.jpg" alt="Infográfico sobre usar Gemini para explorar soluções em três passos" width="360" />
 
 > O Gemini pode ampliar possibilidades e organizar o raciocínio; a avaliação e a validação com as pessoas afetadas continuam essenciais.
 
@@ -3760,11 +3790,332 @@ Incluir o arquivo da música para permitir a escuta no portfólio. Publicação 
 
 ---
 
+<a id="semana13"></a>
+
+# 🎒 SEMANA 13 — Passa essa dica!
+
+### 📅 16 a 22/11/2026 · Estágio 4: Lidera e Influencia
+
+Abri minha mochila de recursos para compartilhar um caminho que uso com Gemini: transformar um briefing amplo em um MVP demonstrável, com prioridades, critérios e limites claros.
+
+<a id="semana13-dica"></a>
+
+<details open>
+<summary><strong>🎒 Desafio — Do briefing ao MVP demonstrável</strong></summary>
+
+### 📅 22/11/2026 · ✅ Dica compartilhada no grupo
+
+### 🎯 O que foi proposto
+
+Compartilhar um uso real do Gemini em três partes: a dificuldade que ajudou a resolver, o prompt ou caminho utilizado e como outra pessoa pode adaptar a dica.
+
+### 💬 Me ajudou a…
+
+Sair de uma ideia ampla e definir o que a equipe precisava entregar primeiro, como saberíamos que estava funcionando e o que mostrar na demo.
+
+### 🛠️ Fiz assim…
+
+Colei o briefing do desafio no Gemini e usei o pedido abaixo.
+
+### 💬 Meu prompt
+
+Atue como product manager de hackathon. Use o briefing e as restrições que vou fornecer; não invente requisitos nem trate ideias como funcionalidades já implementadas. Primeiro, faça até 6 perguntas sobre prazo, tamanho e habilidades da equipe, tecnologias disponíveis e estado atual do projeto. Depois das minhas respostas, entregue:  
+1. uma tabela ligando cada requisito do desafio a uma necessidade do usuário, uma funcionalidade do MVP e um critério verificável de aceitação;
+2. uma priorização Must/Should/Could, considerando o tempo disponível;
+3. os maiores riscos técnicos, dependências e uma alternativa simples caso cada parte falhe;
+4. um roteiro de demo de 2 minutos que mostre somente o que realmente funciona.
+   Ao final, destaque qualquer promessa do pitch que ainda não tenha evidência no produto.
+
+### 🔄 Para adaptar…
+
+Informe o tempo restante, o tamanho da equipe, as habilidades de cada pessoa e o que já funciona. Para um trabalho freelancer, substitua o briefing pelo pedido do cliente e acrescente prazo, orçamento e limites do escopo.
+
+### 🧠 O que aprendi
+
+Uma ideia se torna mais fácil de executar quando as prioridades e os critérios de aceitação são verificáveis. O roteiro da demo precisa mostrar o que funciona, e o pitch deve deixar visíveis as promessas que ainda dependem de implementação.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana13-estudo"></a>
+
+<details open>
+<summary><strong>🧠 Flashcards, quizzes e aprendizado guiado</strong></summary>
+
+### 📅 16–17/11/2026 · 📚 Recursos apresentados à comunidade
+
+### 🎯 O que foi explorado
+
+A Sessão Gemini #07 abordou flashcards e quizzes para revisão. Na sequência, a comunidade explorou aprendizado guiado: uma pergunta ou explicação curta por vez, seguida de uma questão para tentar com autonomia.
+
+### 🔎 Como se conecta à semana
+
+O foco era compartilhar estratégias úteis e adaptáveis. Meu exemplo compartilhado foi a organização do MVP; não há evidência de um conjunto de flashcards ou quiz produzido por mim nesses anexos.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana13-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 13</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+Compartilhar um prompt é mais útil quando explico o problema que ele resolve, as informações necessárias e como adaptá-lo. O mesmo raciocínio pode apoiar hackathons, estudos e trabalhos freelancer.
+
+### 🏁 Registro da semana
+
+A dica foi compartilhada em 22/11. O desafio previa 25 pontos e o prazo informado para o check-out era 22/11/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação recebida não estão confirmados.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana14"></a>
+
+# 🃏 SEMANA 14 — Minha carta de liderança
+
+### 📅 23 a 29/11/2026 · Estágio 4: Lidera e Influencia
+
+Uni liderança, inteligência artificial e a simbologia do tarot para refletir sobre minhas forças e sobre a autogestão que quero desenvolver.
+
+<a id="semana14-carta"></a>
+
+<details open>
+<summary><strong>🃏 Desafio — O Louco: A Jornada do Espírito Livre</strong></summary>
+
+### 📅 29/11/2026 · ✅ Reflexão compartilhada · arte fornecida
+
+### 🎯 O que foi proposto
+
+Fazer uma autoavaliação guiada de dez competências de liderança, apoiada em exemplos reais, e transformar a síntese revisada em uma Carta de Liderança. As notas expressam uma percepção pessoal naquele momento.
+
+### 🚀 O que eu fiz
+
+Escolhi unir liderança, IA e a simbologia do tarot. Pedi ao Gemini que analisasse minha trajetória, personalidade, competências, forças e contradições e escolhesse, entre as 78 cartas, aquela que melhor me representava. Sem interferir na escolha, recebi o arcano 0 — O Louco.
+
+### 🗺️ Minha carta
+
+O Louco — A Jornada do Espírito Livre. A arte mostra uma viajante com um gato, diante de montanhas e do mar, com as competências e atributos distribuídos em pergaminhos. Uso a simbologia como recurso criativo de reflexão sobre liderança.
+
+### ✨ Forças de liderança
+
+Inovação interdisciplinar e proatividade construtora.
+
+### 🛠️ Habilidades na carta
+
+Tradução de Mundos e Ignição de Movimento.
+
+### 🎯 Próxima missão — Arquitetura do Foco
+
+“Discernir e priorizar caminhos, limitando frentes para guiar equipes com clareza.” Minha meta é desenvolver a autogestão, aprendendo a priorizar caminhos sem perder minha essência exploradora.
+
+### 💬 Mensagem da carta
+
+“O salto no desconhecido não é cegueira: é a confiança de que cada passo ensina a caminhar e cada limiar revela um novo mundo.”
+
+### 🧠 Minha reflexão
+
+A experiência mostrou uma maneira diferente de usar o Gemini para autoconhecimento e reflexão sobre liderança. Liderar também é aprender a escolher caminhos sem deixar de descobrir novos mundos.
+
+| Competência | Autoavaliação na carta |
+| --- | --- |
+| Escuta ativa e inteligência social | 4/5 |
+| Comunicação | 4/5 |
+| Inteligência emocional | 3/5 |
+| Proatividade | 5/5 |
+| Resiliência | 4/5 |
+| Resolução de problemas | 4/5 |
+| Adaptabilidade | 4/5 |
+| Inovação | 5/5 |
+| Agilidade | 4/5 |
+| Autogestão | 3/5 |
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana14-agenda"></a>
+
+<details open>
+<summary><strong>☕ Conversa com Googler e liderança na prática</strong></summary>
+
+### 📅 24/11/2026 · 📚 Agenda e temas da semana
+
+### 🎯 O que foi explorado
+
+As dez competências abordaram relações, comunicação, iniciativa, resolução de problemas, adaptação e organização de prioridades. A agenda incluiu uma conversa com Barbara Cortes, engenheira de software no Google.
+
+### 🔎 Meu registro
+
+A reflexão compartilhada e a carta são minhas evidências desta semana. Não há confirmação de presença nessa conversa nem a transcrição completa da autoavaliação nos anexos.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana14-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 14</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+Curiosidade e iniciativa ajudam a abrir caminhos. Autogestão me ajuda a escolher quais caminhos seguir e a limitar frentes para transformar exploração em continuidade.
+
+### 🏁 Registro da semana
+
+Compartilhei a reflexão sobre a carta em 29/11. O desafio previa 25 pontos e o prazo informado era 29/11/2026, às 23h59, horário de Brasília. A pontuação e o envio do check-out não estão confirmados.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana15"></a>
+
+# ✈️ SEMANA 15 — Meu Plano de Voo
+
+### 📅 30/11 a 06/12/2026 · Estágio 4: Lidera e Influencia
+
+Transformei a combinação entre karaokê, acessibilidade e Gemini em um plano de encontro para ensinar a organizar ideias de projetos, refinar prompts e questionar sugestões da IA.
+
+<a id="semana15-mixer"></a>
+
+<details open>
+<summary><strong>🎛️ Mixer de Ideias — Karaokê, Libras e Gemini</strong></summary>
+
+### 📅 01/12/2026 · 💡 Ideia compartilhada
+
+### 🎯 O que foi proposto
+
+Combinar um universo inesperado, um tema ou conhecimento e o Gemini para imaginar uma experiência de aprendizagem.
+
+### 💬 Minha combinação
+
+Pensei no encontro entre karaokê e Libras e em como uma experiência colaborativa poderia aproximar pessoas surdas e ouvintes. Questionei a dependência do som no formato tradicional e propus explorar formas de participação mais visuais e interativas.
+
+### 🔎 O que precisa ser validado
+
+As preferências e necessidades devem ser levantadas com as pessoas envolvidas. Materiais em Libras exigem produção e revisão qualificadas; sugestões da IA precisam passar por avaliação humana.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana15-plano"></a>
+
+<details open>
+<summary><strong>✈️ Desafio — Do Zero ao Escopo com Gemini</strong></summary>
+
+### 📅 06/12/2026 · 📝 Plano compartilhado · encontro em planejamento
+
+### 🎯 O que foi proposto
+
+Usar o Gemini para preparar o roteiro de um encontro presencial de estudos que compartilhe conhecimentos, recursos e estratégias aprendidos no programa: definir público, objetivos, atividades, duração e recursos.
+
+### 🚀 Meu Plano de Voo
+
+Do Zero ao Escopo com Gemini: Transformando Ideias em Projetos Mais Acessíveis. O exemplo prático será o processo de elaboração do escopo do meu aplicativo de karaokê colaborativo, pensado para aproximar pessoas surdas e ouvintes.
+
+### 👥 Público
+
+Até 10 estudantes universitários surdos e ouvintes das comunidades das quais participo, interessados em música, acessibilidade e tecnologia. Não será necessário conhecimento prévio de IA, Libras ou programação. As atividades serão em duplas ou pequenos grupos.
+
+### 🎯 Objetivo de aprendizagem
+
+Ao final, os participantes deverão conseguir usar o Gemini para estruturar uma ideia de projeto, definir público e problema principal, selecionar funcionalidades essenciais e identificar suposições e decisões que exigem validação com pessoas.
+
+### 🤖 Conhecimentos que quero compartilhar
+
+Prompts com contexto, objetivo e público; refinamento por perguntas e ajustes; organização de ideias, requisitos e escopo mínimo viável; avaliação crítica das sugestões e dos limites da IA.
+
+### 🛠️ Prompt inicial da prática
+
+Quero desenvolver uma solução para [problema], voltada a [público]. Ajude-me a organizar a ideia. Faça uma pergunta por vez e não presuma necessidades que ainda não confirmei.
+
+### 💻 Recursos previstos
+
+Computador para demonstração, guia digital de prompts e exemplos do escopo, com cópia para consulta sem internet. Dispositivos poderão ser compartilhados. Internet, tomadas, equipamentos e projetor ou TV serão verificados antes da confirmação. A prática ao vivo depende de conexão.
+
+### ♿ Acessibilidade e participação
+
+As preferências de comunicação e os recursos necessários serão consultados previamente. O espaço deverá favorecer iluminação, visibilidade e circulação. Interpretação em Libras, legendas e outros apoios serão informados conforme sua confirmação. Pessoas surdas participarão das decisões que envolvam sua experiência.
+
+### 📅 Status e próximos passos
+
+Encontro em planejamento, com duração prevista de 90 minutos. Data, local e recursos serão confirmados após consulta aos interessados. Um protótipo poderá ser demonstrado se estiver disponível; o guia de prompts será compartilhado quando estiver preparado.
+
+| Etapa | Duração | Atividade prevista |
+| --- | --- | --- |
+| Abertura e acolhimento | 10 min | Apresentações, comunicação e turnos de fala. Pergunta: que barreira você já encontrou em uma atividade em grupo? |
+| Demonstração com Gemini | 20 min | Da ideia do karaokê ao escopo: problema, prompts, funcionalidades essenciais e revisão das sugestões. |
+| Prática guiada | 35 min | Grupos definem problema, público, objetivo e escopo; questionam uma suposição da IA e registram validações necessárias. |
+| Troca de descobertas | 15 min | Compartilhar a proposta, um ajuste de prompt e uma resposta que precisou ser corrigida ou verificada. |
+| Encerramento | 10 min | Retomar aprendizados e registrar uma aplicação possível nos estudos ou projetos. |
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana15-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 15</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+Compartilhar conhecimento começa por compreender quem vai participar. O planejamento precisa combinar objetivos possíveis, prática, recursos e formas de comunicação, deixando claras as decisões ainda pendentes.
+
+### 🏁 Registro da semana
+
+O resumo e os detalhes do Plano de Voo foram compartilhados em 06/12. O desafio previa 25 pontos e o prazo informado para o check-out era 06/12/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação não estão confirmados.
+
+### 📂 O que está planejado
+
+O plano é uma entrega de planejamento. A realização do encontro, um convite final e publicações nas redes não estão confirmados nestes anexos.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
 <a id="projetos-gemini"></a>
 
 # 🤖 Projetos que utilizam Gemini
 
 A jornada também transbordou das atividades do programa para projetos próprios.
+
+### 🎮 Capiba Quest
+
+Usei recursos do Gemini como apoio para estruturar o projeto e desenvolver alguns recursos. O projeto conquistou o **2º lugar no Ideathon**.
+
+[🎮 Explorar Capiba Quest](https://capibaquestgame.vercel.app/)
 
 <div align="center">
 
@@ -4006,6 +4357,11 @@ Minha pergunta também mudou.
 - [x] 🗺️ Seleção 5–4–3–2–1 e reflexão compartilhadas · Semana 12
 - [x] 🎶 Letra de O Céu se Abre em Mim compartilhada
 - [ ] 🎧 Áudio de O Céu se Abre em Mim a incluir
+- [x] 🎒 Dica do briefing ao MVP compartilhada · Semana 13
+- [x] 🃏 Reflexão sobre O Louco e autogestão compartilhada · Semana 14
+- [x] 🎛️ Ideia de karaokê, Libras e Gemini compartilhada · Semana 15
+- [x] ✈️ Plano de Voo compartilhado · Encontro em planejamento
+- [x] 🥈 Capiba Quest · 2º lugar no Ideathon
 
 ---
 
