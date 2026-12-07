@@ -4111,11 +4111,89 @@ O plano é uma entrega de planejamento. A realização do encontro, um convite f
 
 A jornada também transbordou das atividades do programa para projetos próprios.
 
-### 🎮 Capiba Quest
+### Projetos premiados
 
-Usei recursos do Gemini como apoio para estruturar o projeto e desenvolver alguns recursos. O projeto conquistou o **2º lugar no Ideathon**.
+<a id="projeto-capiba-quest"></a>
 
-[🎮 Explorar Capiba Quest](https://capibaquestgame.vercel.app/)
+#### 🎮 Capiba Quest
+
+**🥈 2º lugar · Ideathon P&D Design 2026**
+
+Jogo de exploração cultural pelo Recife Antigo com uma capivara, guias e histórias da cidade. Reúne mapa cultural, passaporte digital e recursos de acessibilidade, como ajustes de contraste e histórias em Libras.
+
+**🤖 Gemini:** Usei recursos do Gemini como apoio para estruturar o projeto e desenvolver alguns recursos.
+
+Idealizado por Beatriz Karoline e desenvolvido pela equipe Os Noobs 2.0: Beatriz Karoline, Daniel Jasmelino e Lucas Alves. A demo foi apresentada à banca no Demoday, durante o REC’n’Play 2026, em 13/11, no Recife (PE).
+
+[🔗 Explorar projeto](https://capibaquestgame.vercel.app/)
+
+<a id="projeto-ghost-route"></a>
+
+#### 🚢 Ghost Route: Quantum Rescue Game
+
+**🥇 1º lugar · Núcleo MPC · Qollab × IonQ 2026**
+
+Jogo educativo de resgate marítimo em cenários de interferência no GPS. Explora sensores quânticos, simulações com Qiskit e navegação sob incerteza, conectando computação quântica, educação e desenvolvimento de jogos.
+
+**🤖 Gemini:** O estudo e a criação de projetos com apoio do Gemini me ajudaram a compreender conceitos quânticos de forma mais prática. Também usei Gemini e Google Slides para estruturar a apresentação do projeto em cinco slides.
+
+Desenvolvido pela equipe QuantGirls: Beatriz Karoline, Daiane Fonseca e Sonia Janara. A premiação corresponde ao Núcleo MPC — Minho, Porto e Coimbra, em Portugal — do Qollab × IonQ Hackathon 2026.
+
+**Outros reconhecimentos no núcleo:** Most Novel · Most Impact · Best Documentation · Best of Quantum Playground.
+
+[🔗 Explorar projeto](https://ghostroutegame.vercel.app/)
+
+<a id="projeto-qubitmusic"></a>
+
+#### 🎵 QubitMusic
+
+**🏅 Best of Quantum Impact · Núcleo MPC**
+
+Projeto que usa circuitos quânticos para gerar trilhas sonoras adaptativas, conectando computação quântica e criação musical.
+
+Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e Coimbra — do Qollab × IonQ Hackathon 2026.
+
+[🔗 Explorar projeto](https://qubitmusic.vercel.app/)
+
+<a id="projeto-qubit-stories"></a>
+
+#### 📖 Qubit Stories
+
+**🏅 Best of Quantum Unlocked · Núcleo MPC**
+
+Histórias ilustradas e experimentos com Qiskit para apresentar conceitos de computação quântica. Os materiais incluem inglês, português do Brasil, português de Portugal e espanhol.
+
+Desenvolvido pela equipe QuantGirls e premiado no Núcleo MPC — Minho, Porto e Coimbra — do Qollab × IonQ Hackathon 2026.
+
+[📖 Ver projeto no GitHub](https://github.com/SouBeatrizKaroline/QollabQuantumHackathon_QubitStories)
+
+<a id="projeto-safraflux"></a>
+
+#### 🌾 SafraFlux
+
+**🏅 Top 10 projetos premiados · Privacy Sprint**
+
+Projeto da equipe SheBuilds que integra blockchain, Cloak e Zcash para promover privacidade financeira e pagamentos seguros no agronegócio.
+
+**🤖 Gemini:** Usei o Gemini principalmente para entender melhor cripto e blockchain, pesquisar informações necessárias em diferentes momentos e gerar imagens.
+
+Entre os dez projetos premiados no Privacy Sprint da Superteam Brasil, durante o Colosseum Crypto World’s Fair Hackathon, na Privacy Week: Cloak e Zcash, em outubro de 2026.
+
+[🔗 Explorar projeto](https://safraflux.soubeatrizkaroline.workers.dev/)
+
+### Mais projetos da jornada
+
+<a id="projeto-orbitalq"></a>
+
+#### 🛰️ OrbitalQ
+
+Projeto desenvolvido para o NASA Space Apps Challenge 2026, na proposta Planet X and SPHEREx (Advanced).
+
+**🤖 Gemini:** Usei o Gemini para pesquisar e analisar possibilidades para o projeto.
+
+Não recebemos premiação. O projeto reúne uma experiência de pesquisa e exploração de possibilidades que quero manter no portfólio.
+
+[🔗 Explorar projeto](https://orbitalq.streamlit.app/)
 
 <div align="center">
 
@@ -4361,7 +4439,7 @@ Minha pergunta também mudou.
 - [x] 🃏 Reflexão sobre O Louco e autogestão compartilhada · Semana 14
 - [x] 🎛️ Ideia de karaokê, Libras e Gemini compartilhada · Semana 15
 - [x] ✈️ Plano de Voo compartilhado · Encontro em planejamento
-- [x] 🥈 Capiba Quest · 2º lugar no Ideathon
+- [x] 🥈 Capiba Quest · 2º lugar no Ideathon P&D Design 2026
 
 ---
 
