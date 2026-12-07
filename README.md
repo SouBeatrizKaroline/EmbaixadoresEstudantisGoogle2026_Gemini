@@ -201,6 +201,35 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 </details>
 
 <details>
+<summary><strong>🗣️ Semana 10 — Minha apresentação de impacto</strong></summary>
+
+- [🗣️ Desafio — Minha Apresentação de Impacto](#semana10-apresentacao)
+- [🎯 Inteligência de público — A mesma história, diferentes focos](#semana10-publico)
+- [☕ Conversa com Googler — Julia Harnisch](#semana10-julia)
+- [🏁 Retrospectiva da Semana 10](#semana10-retrospectiva)
+
+</details>
+
+<details>
+<summary><strong>💡 Semana 11 — Minha ideia em cena</strong></summary>
+
+- [💡 Desafio — Minha Ideia em Cena](#semana11-ideia)
+- [🧩 Do problema real à ferramenta adequada](#semana11-ferramentas)
+- [🏁 Retrospectiva da Semana 11](#semana11-retrospectiva)
+
+</details>
+
+<details>
+<summary><strong>🎵 Semana 12 — Trilha da minha virada com o Gemini</strong></summary>
+
+- [🗺️ Meu 5–4–3–2–1 — Pistas da jornada](#semana12-mapa)
+- [🎶 Desafio — O Céu se Abre em Mim](#semana12-musica)
+- [☕ Conversa com Googler — Giovana Ventre](#semana12-giovana)
+- [🏁 Retrospectiva da Semana 12](#semana12-retrospectiva)
+
+</details>
+
+<details>
 <summary><strong>✨ Extras da jornada</strong></summary>
 
 - [🤖 Projetos que utilizam Gemini](#projetos-gemini)
@@ -260,6 +289,11 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 | 23/10/2026 | ✨ Semana 9 | Link do jogo do hackathon compartilhado | 🎮 Demo pública |
 | 23/10/2026 | ✨ Semana 9 | Arte educativa sobre ideação com Gemini | 📝 Material preparado; publicação não confirmada |
 | até 25/10/2026 | ✨ Semana 9 | Check-out semanal | 📝 Envio não confirmado |
+| 27–28/10/2026 | Semana 10 | ☕ Julia Harnisch · Aprender criando e usar IA com senso crítico | ✅ Registro compartilhado |
+| 01/11/2026 | Semana 10 | 🗣️ Apresentação narrativa, bio e inteligência de público compartilhadas | ✅ Registro compartilhado |
+| 08/11/2026 | Semana 11 | 💡 Ghost Route em cinco slides · Processo compartilhado | ✅ Registro compartilhado |
+| 13/11/2026 | Semana 12 | ☕ Giovana Ventre · Persistência e possibilidades de carreira | ✅ Registro compartilhado |
+| 15/11/2026 | Semana 12 | 🎵 5–4–3–2–1 e letra de O Céu se Abre em Mim · Áudio a incluir | 🎧 Áudio a incluir |
 
 ---
 
@@ -3311,6 +3345,421 @@ Uma publicação ensinando algo aprendido poderia valer 40 pontos. O material ed
 
 ---
 
+<a id="semana10"></a>
+
+# 🗣️ SEMANA 10 — Minha apresentação de impacto
+
+### 📅 26/10 a 01/11/2026 · Estágio 3: Gera Valor
+
+Do mapa de competências à comunicação: transformei experiências reais em uma apresentação pessoal e uma bio, ajustando o foco para diferentes públicos.
+
+<a id="semana10-apresentacao"></a>
+
+<details open>
+<summary><strong>🗣️ Desafio — Minha Apresentação de Impacto</strong></summary>
+
+### 📅 01/11/2026 · ✅ Apresentação e bio compartilhadas no grupo
+
+### 🎯 O que foi proposto
+
+Retomar o mapa da Semana 9 e usar o Gemini para organizar uma apresentação narrativa de 30 a 60 segundos e uma bio de duas a três frases. A sequência conecta ponto de partida, desafio, ação, mudança e aprendizado, com revisão dos fatos.
+
+### 🚀 O que eu fiz
+
+Compartilhei minha trajetória, da curiosidade por computadores aos hackathons, conectando formação, desenvolvimento e aprendizagem. O Ghost Route dá continuidade à experiência explorada no mapa de competências.
+
+### 💬 Minha apresentação narrativa
+
+Minha história com a tecnologia começou aos três anos, quando já explorava computadores por curiosidade. Hoje, minha trajetória conecta Engenharia Cartográfica e de Agrimensura na UFPE, Marketing na Uninassau, além de alguns outros cursos e experiências em desenvolvimento de software, inteligência artificial e inovação.
+
+Foi nos hackathons que encontrei uma forma de transformar essa curiosidade em projetos reais. Em 2022, participei de uma competição do Canadá com o projeto ReclApp. Mesmo sem dominar o inglês, encontrei maneiras de colaborar com minha dupla, e conquistamos a vitória.
+
+Mais recentemente, vencemos o nó MPC do Qollab × IonQ Global Hackathon, em Portugal, com o Ghost Route, um jogo que explora sensoriamento quântico e incerteza. Participei da ideação e do desenvolvimento, enfrentando desafios de tempo e idioma.
+
+Essas experiências me ensinaram que persistência e paciência são fundamentais. Mais do que conquistar reconhecimento externo, quero construir uma trajetória na qual eu mesma consiga reconhecer meu próprio valor.
+
+### ✨ Minha bio
+
+Minha trajetória conecta Engenharia, Marketing, Saúde, e projetos de tecnologia, com atuação em desenvolvimento full stack, inteligência artificial, UX/UI e inovação. Participei de equipes vencedoras de hackathons internacionais e nacionais, incluindo o ReclApp, no Canadá, e o Ghost Route, vencedor do nó MPC do Qollab × IonQ Global Hackathon, em Portugal. Acredito na persistência, na colaboração e na aprendizagem contínua como caminhos para transformar desafios em soluções e reconhecer meu próprio valor.
+
+### 🧠 O que aprendi
+
+Uma competência fica mais compreensível quando aparece ligada a uma situação real. Também preciso revisar o tamanho do texto e ensaiar a fala para caber no tempo proposto. O resultado do Ghost Route é apresentado como vitória do nó MPC, em Portugal.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana10-publico"></a>
+
+<details open>
+<summary><strong>🎯 Inteligência de público — A mesma história, diferentes focos</strong></summary>
+
+### 📅 01/11/2026 · ✅ Reflexão compartilhada
+
+### 🎯 O que foi proposto
+
+Contar a mesma experiência para um professor, um recrutador, um gestor e um colega, escolhendo o que destacar para cada pessoa.
+
+### 👩‍🏫 Para um professor
+
+Conhecimentos adquiridos, aplicação de conceitos de computação quântica em um jogo e contribuição para minha formação multidisciplinar.
+
+### 💼 Para um recrutador
+
+Minha participação na ideação e no desenvolvimento, a colaboração em equipe e os desafios de tempo e idioma.
+
+### 👔 Para um gestor
+
+Como a equipe transformou uma ideia em solução, tomou decisões e trabalhou de forma colaborativa.
+
+### 🤝 Para um colega
+
+Os bastidores, as dificuldades com o idioma e a pressão do tempo; não precisamos saber tudo para começar.
+
+### 💡 Minha reflexão
+
+Comunicar bem não significa mudar quem somos, mas destacar o que torna nossa história relevante para quem está ouvindo.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana10-julia"></a>
+
+<details open>
+<summary><strong>☕ Conversa com Googler — Julia Harnisch</strong></summary>
+
+### 📅 27–28/10/2026 · 💬 Participação e reflexões registradas nas mensagens
+
+### 🎙️ O encontro
+
+A conversa com Julia Harnisch, Software Engineer no Google Brasil, trouxe exemplos de trajetória e comunicação do trabalho técnico.
+
+### 💬 O que compartilhei
+
+Destaquei que trajetórias têm altos e baixos e que vale tentar. Depois, relacionei meus estudos e criações com Gemini à compreensão mais prática de conceitos quânticos usados no hackathon.
+
+### 🧠 Meu olhar sobre IA
+
+Vejo a IA como ferramenta que precisa de direção, revisão e senso crítico humano. Ao receber uma sugestão, posso questionar sua utilidade, explorar combinações e corrigir respostas.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana10-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 10</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+Reconhecer minhas experiências é uma etapa; comunicar seu valor com clareza e adequação ao público é outra. A apresentação e a reflexão foram compartilhadas em 01/11.
+
+### 🏁 Registro da semana
+
+O desafio previa 25 pontos e o prazo do check-out era 01/11/2026, às 23h59, horário de Brasília. As mensagens não confirmam o envio do formulário, a pontuação recebida ou uma publicação nas redes.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana11"></a>
+
+# 💡 SEMANA 11 — Minha ideia em cena
+
+### 📅 02 a 08/11/2026 · Estágio 3: Gera Valor
+
+Usei Gemini e Google Slides para comunicar o Ghost Route em cinco slides, com uma narrativa voltada à continuidade do projeto e à busca de colaboração.
+
+<a id="semana11-ideia"></a>
+
+<details open>
+<summary><strong>💡 Desafio — Minha Ideia em Cena</strong></summary>
+
+### 📅 08/11/2026 · ✅ Processo e projeto compartilhados no grupo
+
+### 🎯 O que foi proposto
+
+Estruturar uma ideia com apoio do Gemini em um roteiro de até cinco slides: contexto, problema ou oportunidade, ideia, benefício esperado e convite à ação. Revisar o roteiro e montar a apresentação no Google Slides, adequando a mensagem ao interlocutor.
+
+### 🚀 O que eu fiz
+
+Escolhi Ghost Route — Quantum Rescue Game, um jogo 2D de resgate marítimo em pixel art que explora sensoriamento quântico e incerteza. Registrei o uso do Gemini e do Google Slides para transformar a proposta em uma apresentação de cinco slides com storytelling.
+
+### 🎯 Meu objetivo
+
+Continuar desenvolvendo o Ghost Route e buscar novas parcerias e oportunidades de colaboração.
+
+### 🏆 Contexto do projeto
+
+O projeto venceu o nó MPC do Qollab × IonQ Global Hackathon 2026, em Portugal. A conquista é coletiva e serve de contexto para apresentar a proposta.
+
+### 📂 Evidência disponível
+
+A mensagem de 08/11 descreve o processo e aponta para a demo pública. O arquivo ou link dos cinco slides não foi incluído nos materiais desta atualização.
+
+### 🧠 O que aprendi
+
+A apresentação precisa deixar compreensível a proposta e o próximo passo desejado. Benefícios esperados devem ficar separados de resultados comprovados.
+
+[🎮 Jogar Ghost Route](https://ghostroutegame.vercel.app/)
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana11-ferramentas"></a>
+
+<details open>
+<summary><strong>🧩 Do problema real à ferramenta adequada</strong></summary>
+
+### 📅 05–06/11/2026 · 📚 Orientações e agenda da semana
+
+### 🎯 O que foi explorado
+
+A orientação foi começar pelo problema real: resgatar referências no Drive, analisar dados no Planilhas, organizar argumentos no Docs e dar forma visual à narrativa no Slides.
+
+### 🔄 Conexão com minha atividade
+
+No meu registro, a combinação efetivamente descrita foi Gemini e Google Slides. As outras ferramentas apareceram como possibilidades apresentadas à comunidade.
+
+### 🎙️ Agenda da semana
+
+A Masterclass com Creator #03, com Giulia Bordignon, estava marcada para 06/11, às 16h. Não há confirmação pessoal de presença nos anexos.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana11-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 11</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+O mapa de competências da Semana 9 virou narrativa pessoal na Semana 10 e, agora, ajudou a comunicar uma proposta de projeto. Estruturar a história também ajuda a explicar o apoio que procuro.
+
+### 🏁 Registro da semana
+
+O desafio previa 25 pontos. O prazo informado era 08/11/2026, às 23h59, horário de Brasília. O compartilhamento está registrado; o envio do formulário, publicações externas e reuniões com possíveis parceiros não estão confirmados.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana12"></a>
+
+# 🎵 SEMANA 12 — Trilha da minha virada com o Gemini
+
+### 📅 09 a 15/11/2026 · Estágio 4: Lidera e Influencia
+
+Retomei experiências, descobertas e trocas da jornada e transformei a reflexão em “O Céu se Abre em Mim”, com energia de abertura de anime e um toque de forró.
+
+<a id="semana12-mapa"></a>
+
+<details open>
+<summary><strong>🗺️ Meu 5–4–3–2–1 — Pistas da jornada</strong></summary>
+
+### 📅 15/11/2026 · ✅ Seleção e reflexão compartilhadas
+
+### 🎯 O que foi proposto
+
+Selecionar cinco atividades, quatro descobertas, três criações, duas pessoas e uma habilidade. Investigar mudanças reais com exemplos, organizar um mapa de antes e agora e transformar a reflexão em música com apoio do Gemini.
+
+### 🖐️ Cinco momentos e atividades
+
+Refletir sobre IA na minha vida e nos meus projetos; trocar ideias com a comunidade; participar da conversa com Giovana Ventre; explorar prompts para jogos; usar Gemini para organizar ideias e partes de GDDs.
+
+### 💡 Quatro descobertas
+
+Mesmo já usando IA, continuo descobrindo aplicações. Gemini pode apoiar a organização de jogos e GDDs. Buscas mais ativas por notícias e editais são algo que ainda quero experimentar. Persistir pode exigir ajustar a estratégia.
+
+### 🎨 Três criações
+
+Prompts para jogos; organização de ideias e partes de GDDs; a música que transformou minhas reflexões em aventura, fases e novos horizontes.
+
+### 🤝 Duas pessoas
+
+Uma colega da equipe da Game Jam Plus e Giovana Ventre, que conheci no encontro com o Google. As trocas com pessoas também fazem parte do aprendizado.
+
+### 🌱 Um aprendizado
+
+Continuar tentando, mas recalibrar a estratégia quando o caminho muda: esse é meu jeito de seguir para a próxima fase.
+
+### 🔎 O que este registro mostra
+
+Compartilhei a seleção e a reflexão que acompanham a música. O mapa completo em formato de antes e agora não foi anexado; não atribuo mudanças, ganhos de tempo ou resultados que não foram descritos.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana12-musica"></a>
+
+<details open>
+<summary><strong>🎶 Desafio — O Céu se Abre em Mim</strong></summary>
+
+### 📅 15/11/2026 · 🎵 Letra compartilhada · áudio a incluir
+
+### 🎯 O que foi proposto
+
+Criar uma trilha da virada com letra e voz em português, inspirada na própria experiência, revisar o resultado e compartilhar a música ou um link com a história por trás dela.
+
+### 🚀 Minha criação
+
+Minha trilha ganhou energia de abertura de anime com um toque de forró. A letra usa mapas, missões, fases e novas rotas para falar de persistência e adaptação.
+
+### 💬 O trecho que representa minha virada
+
+“Se a fase pesa, eu mudo o compasso. / Troco a rota, refaço o traço. / Minha virada acabou de começar!”
+
+### 🎧 Ouvir a música
+
+O arquivo de áudio será incluído aqui quando enviado. A letra já pode ser lida abaixo.
+
+### 📝 Letra completa
+
+[Verso 1]  
+Meu mapa se move no sopro do ar,  
+se apaga um caminho, eu volto a traçar.  
+Guardo no peito a próxima missão,  
+danço com o mundo fora do padrão.  
+
+[Pré-refrão]  
+Se a rota se fecha, recalculo o passo,  
+mudo o compasso, redesenho o traço.  
+Conto até três, deixo a noite passar;  
+na batida certa, volto a voar.  
+
+[Refrão]  
+Tô no topo do meu mundo, sim,  
+o céu que eu procuro se abre em mim.  
+Força em dobro, eu volto a tentar;  
+se a fase pesa, eu mudo o compasso.  
+Troco a rota, refaço o traço,  
+minha virada acabou de começar!  
+
+[Verso 2]  
+Abre um portal no céu de anil,  
+a noite acende o que era sutil.  
+Se o vento me vira, eu giro também,  
+transformo o desvio em rota além.  
+
+[Pré-refrão]  
+Se a rota se fecha, recalculo o passo,  
+mudo o compasso, redesenho o traço.  
+Conto até três, deixo a noite passar;  
+na batida certa, volto a voar.  
+
+[Refrão]  
+Tô no topo do meu mundo, sim,  
+o céu que eu procuro se abre em mim.  
+Força em dobro, eu volto a tentar;  
+se a fase pesa, eu mudo o compasso.  
+Troco a rota, refaço o traço,  
+minha virada acabou de começar!  
+
+[Ponte]  
+Não sou o mapa: sou quem vai traçar  
+o próximo passo, o próximo lugar.  
+Meu jeito ninja é mudar e seguir,  
+cair no ritmo e voltar a subir!  
+
+[Refrão final]  
+Tô no topo do meu mundo, sim,  
+o céu que eu procuro se abre em mim.  
+Força em dobro, eu volto a tentar;  
+se a fase pesa, eu mudo o compasso.  
+Troco a rota, refaço o traço,  
+minha virada acabou de começar!  
+
+[Final]  
+O céu se abre em mim!  
+Minha virada acabou de começar!  
+
+### 🧠 O que a música representa
+
+Persistir sem repetir tudo do mesmo jeito: mudar o compasso, recalcular a rota e continuar construindo. A canção é uma expressão criativa dessa reflexão.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana12-giovana"></a>
+
+<details open>
+<summary><strong>☕ Conversa com Googler — Giovana Ventre</strong></summary>
+
+### 📅 13/11/2026 · 💬 Participação e reflexão registradas nas mensagens
+
+### 🎙️ O encontro
+
+A conversa com Giovana Ventre, Counsel, Litigation no Google Brasil, trouxe perspectivas de carreira e possibilidades de soluções na área do Direito.
+
+### 💬 Minha reflexão
+
+Compartilhei que às vezes me sinto cansada de tentar, mas lembro das oportunidades que esse movimento já me trouxe. Posso não estar onde quero, mas já não estou onde estava. A conversa reforçou a importância de tentar.
+
+### 🧠 Conexão com a trilha
+
+A ideia de seguir tentando e ajustar a rota aparece tanto nessa reflexão quanto na música e no aprendizado escolhido para o 5–4–3–2–1.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
+<a id="semana12-retrospectiva"></a>
+
+<details open>
+<summary><strong>🏁 Retrospectiva da Semana 12</strong></summary>
+
+### 📝 Envio do check-out não confirmado
+
+### 🧠 O que levo desta semana
+
+Revisitar produções e conversas me ajuda a reconhecer aprendizados concretos e encontrar uma forma criativa de compartilhá-los. Uso IA como apoio e preservo meu papel nas escolhas e ajustes.
+
+### 🏁 Registro da semana
+
+A seleção, a reflexão e a letra foram compartilhadas em 15/11. O desafio previa 25 pontos e o prazo informado para o check-out era 15/11/2026, às 23h59, horário de Brasília. O envio do formulário e a pontuação não estão confirmados.
+
+### 📂 Próximo registro
+
+Incluir o arquivo da música para permitir a escuta no portfólio. Publicação nas redes e realização de grupo de estudos não estão confirmadas nestes materiais.
+
+[⬆️ Voltar ao sumário](#sumario)
+
+</details>
+
+---
+
 <a id="projetos-gemini"></a>
 
 # 🤖 Projetos que utilizam Gemini
@@ -3551,6 +4000,12 @@ Minha pergunta também mudou.
 - [x] 🎮 Link do jogo do hackathon compartilhado
 - [ ] 💡 Publicar o material educativo de ideação com Gemini e guardar a evidência
 - [ ] 🏁 Enviar o check-out da Semana 9
+- [x] 🗣️ Apresentação narrativa e bio compartilhadas · Semana 10
+- [x] 🎯 Comunicação adaptada para quatro públicos
+- [x] 💡 Processo de criação dos cinco slides do Ghost Route compartilhado · Semana 11
+- [x] 🗺️ Seleção 5–4–3–2–1 e reflexão compartilhadas · Semana 12
+- [x] 🎶 Letra de O Céu se Abre em Mim compartilhada
+- [ ] 🎧 Áudio de O Céu se Abre em Mim a incluir
 
 ---
 
