@@ -257,6 +257,17 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 </details>
 
 <details>
+<summary><strong>🌐 Semana 16 — Meu Próximo Passo</strong></summary>
+
+- [Desafio — Meu Próximo Passo](#semana16)
+- [Encontro no Moinho Recife](#semana16-encontro)
+- [Retrospectiva da Semana 16](#semana16-retrospectiva)
+
+</details>
+
+- [🏁 Semana 17 — Última semana do programa](#semana17)
+
+<details>
 <summary><strong>✨ Extras da jornada</strong></summary>
 
 - [🤖 Projetos que utilizam Gemini](#projetos-gemini)
@@ -325,6 +336,8 @@ Quando uma atividade aconteceu dentro de um espaço privado, registro apenas aqu
 | 29/11/2026 | 🃏 Semana 14 | O Louco · Reflexão sobre forças e autogestão | ✅ Registro compartilhado |
 | 01/12/2026 | ✈️ Semana 15 | Mixer de Ideias · Karaokê, Libras e Gemini | ✅ Registro compartilhado |
 | 06/12/2026 | ✈️ Semana 15 | Plano de Voo compartilhado · Encontro em planejamento | 📝 Planejamento compartilhado |
+| 09/12/2026 | Semana 16 | Encontro do Google Gemini no Moinho Recife | Participação presencial |
+| 13/12/2026 | Semana 16 | Meu Próximo Passo · Portfólio online | Compartilhado no grupo |
 
 ---
 
@@ -1931,7 +1944,7 @@ Percebi que meu desafio não estava necessariamente em uma disciplina específic
 
 ### 💬 Minha resposta #02
 
-> **Eu tenho dificuldade em entender certas lógicas principalmente em questão de estruturação social, por que tenho TEA, então consigo estudar e compreender de modo geral, mas não ter uma visão neurotipica.**
+> **Tenho dificuldade para entender algumas dinâmicas sociais quando as regras ficam implícitas. Consigo estudar o assunto e compreender os padrões gerais.**
 
 ### 🔎 Onde estava o desafio?
 
@@ -2489,7 +2502,7 @@ Usar o Google Gemini para tirar as pendências da cabeça, organizá-las em cate
 
 Estruturei minha rotina em compromissos fixos, blocos flexíveis, tarefas recorrentes e prazos a confirmar. O planejamento considera faculdade EAD, aulas de inglês e espanhol no NLC, busca profissional, portfólio, CNH, projetos, autocuidado, cuidados com o gato, organização da casa e lazer.
 
-Como tenho **TEA e TDAH**, adaptei o sistema com poucas prioridades por dia, micro-etapas, pausas, margens para imprevistos e duas alternativas para dias de baixa energia: **Modo Sobrevivência** e **Modo Mínimo**.
+Para acomodar diferentes ritmos ao longo da semana, adaptei o sistema com poucas prioridades por dia, micro-etapas, pausas, margens para imprevistos e duas alternativas para dias de baixa energia: **Modo Sobrevivência** e **Modo Mínimo**.
 
 ### ⚙️ Sistema sem duplicação
 
@@ -4109,6 +4122,44 @@ O plano é uma entrega de planejamento. A realização do encontro, um convite f
 
 ---
 
+<a id="semana16"></a>
+
+# 🌐 SEMANA 16 — Meu Próximo Passo
+
+## Desafio — Meu Próximo Passo
+
+Escolhi o **Caminho C — Portfólio Online** e usei o Gemini para criar uma versão focada nos meus projetos. Parti do site que venho construindo desde o início do programa e reuni projetos como Ghost Route, Capiba Quest e VivIA.
+
+[Abrir o portfólio da Semana 16](https://sites.google.com/view/atividadesemana16/full-page-embed)
+
+<a id="semana16-encontro"></a>
+
+## 📸 Encontro no Moinho Recife
+
+Em 9 de dezembro, participei do encontro **“Descubra o que você pode fazer”**, do Google Gemini, no Moinho Recife. Conheci pessoalmente outros embaixadores e troquei experiências sobre como usamos a IA na prática.
+
+<a href="assets/semana-16/moinho-recife-01.webp"><img src="assets/semana-16/moinho-recife-01.webp" width="105" alt="Foto 1 do encontro no Moinho Recife"></a>
+<a href="assets/semana-16/moinho-recife-02.webp"><img src="assets/semana-16/moinho-recife-02.webp" width="105" alt="Foto 2 do encontro no Moinho Recife"></a>
+<a href="assets/semana-16/moinho-recife-03.webp"><img src="assets/semana-16/moinho-recife-03.webp" width="105" alt="Foto 3 do encontro no Moinho Recife"></a>
+<a href="assets/semana-16/moinho-recife-04.webp"><img src="assets/semana-16/moinho-recife-04.webp" width="105" alt="Foto 4 do encontro no Moinho Recife"></a>
+<a href="assets/semana-16/moinho-recife-05.webp"><img src="assets/semana-16/moinho-recife-05.webp" width="105" alt="Foto 5 do encontro no Moinho Recife"></a>
+
+<a id="semana16-retrospectiva"></a>
+
+## 🏁 Retrospectiva da Semana 16
+
+Revisei o portfólio pensando em quem conhece meus projetos pela primeira vez. Isso me ajudou a explicar qual problema cada projeto aborda, como foi construído e onde pode ser testado. Em 13 de dezembro, compartilhei no grupo dos embaixadores a versão do desafio e o site que mantenho desde o início do programa.
+
+---
+
+<a id="semana17"></a>
+
+# 🏁 SEMANA 17 — Última semana do programa
+
+A última semana é a próxima etapa da jornada.
+
+---
+
 <a id="projetos-gemini"></a>
 
 # 🤖 Projetos que utilizam Gemini
@@ -4122,6 +4173,7 @@ A jornada também transbordou das atividades do programa para projetos próprios
 | [🌕 Aqua Lunar](https://soubeatrizkaroline.github.io/SpaceMiningChallenge2026_AquaLunar/) | Proposta de uso do gelo lunar para produzir oxigênio e hidrogênio. | Pesquisa, análise de hipóteses e identificação do que precisava de validação. | 🥇 1º lugar · Space Mining Challenge Brasil 2026 |
 | [🎮 Capiba Quest](https://capibaquestgame.vercel.app/) | Jogo de exploração cultural pelo Recife Antigo, com uma capivara. | Estruturação do projeto e apoio a alguns recursos. | 🥈 2º lugar · Ideathon P&D Design 2026 |
 | [🚢 Ghost Route: Quantum Rescue Game](https://ghostroutegame.vercel.app/) | Jogo de resgate marítimo que explora sensores quânticos e navegação sob incerteza. | Pesquisa de conceitos quânticos e organização da apresentação. | 🥇 1º lugar · Núcleo MPC · Qollab × IonQ 2026 |
+| [🧭 QRota](https://qrota-app.streamlit.app/) | Projeto desenvolvido para o AutismoTech Hackathon 2026. | Feito com o Gemini. | Aplicativo disponível |
 | [🎵 QubitMusic](https://qubitmusic.vercel.app/) | Circuitos quânticos aplicados à criação de trilhas sonoras adaptativas. | Pesquisa e análise de conceitos e possibilidades. | 🏅 Best of Quantum Impact · Núcleo MPC |
 | [📖 Qubit Stories](https://github.com/SouBeatrizKaroline/QollabQuantumHackathon_QubitStories) | Histórias ilustradas e experimentos com Qiskit para aprender computação quântica. | Pesquisa e análise de conceitos e possibilidades. | 🏅 Best of Quantum Unlocked · Núcleo MPC |
 | [🌾 SafraFlux](https://safraflux.soubeatrizkaroline.workers.dev/) | Privacidade financeira e pagamentos no agronegócio com blockchain, Cloak e Zcash. | Pesquisa sobre cripto e blockchain e geração de imagens. | 🏅 Top 10 premiados · Privacy Sprint |
