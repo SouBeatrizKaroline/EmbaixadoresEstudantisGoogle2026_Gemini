@@ -432,6 +432,25 @@
     .moinho-gallery{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
     .moinho-gallery a{display:block;width:clamp(72px,14vw,112px);border-radius:8px}
     .moinho-gallery img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--line);border-radius:inherit}
+    .moinho-viewer{
+      position:fixed;inset:0;margin:0;width:100%;height:100%;
+      max-width:none;max-height:none;padding:clamp(16px,4vw,48px);
+      border:0;background:transparent;color:#fff;overflow:hidden;
+    }
+    .moinho-viewer[open]{display:grid;place-items:center}
+    .moinho-viewer::backdrop{background:rgba(7,16,31,.76)}
+    .moinho-viewer img{
+      display:block;max-width:100%;max-height:calc(100dvh - 112px);
+      width:auto;height:auto;object-fit:contain;border-radius:8px;
+    }
+    .moinho-viewer form{position:absolute;inset:0;pointer-events:none}
+    .moinho-viewer-close{
+      position:absolute;top:12px;right:12px;width:44px;height:44px;
+      border:1px solid rgba(255,255,255,.55);border-radius:50%;
+      background:#101f3d;color:#fff;font-size:1.5rem;cursor:pointer;pointer-events:auto;
+    }
+    .moinho-viewer-close:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    html:has(.moinho-viewer[open]){overflow:hidden}
   </style>
 </head>
 <body>
@@ -1983,7 +2002,33 @@ Para acomodar diferentes ritmos ao longo da semana, adaptei o sistema com poucas
 
   <div class="cat-toast" id="catToast"><strong>🐈‍⬛ Batman informa:</strong><br><span id="catText"></span></div>
 
+  <dialog class="moinho-viewer" id="moinho-viewer" aria-label="Foto ampliada do encontro no Moinho Recife">
+    <form method="dialog">
+      <button class="moinho-viewer-close" type="submit" aria-label="Fechar foto" autofocus>×</button>
+    </form>
+    <img alt="" />
+  </dialog>
+
   <script>
+    const moinhoViewer = document.getElementById('moinho-viewer');
+    const moinhoPhoto = moinhoViewer.querySelector('img');
+    document.querySelector('.moinho-gallery').addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link || typeof moinhoViewer.showModal !== 'function' ||
+          event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const photoNumber = Array.from(link.parentElement.children).indexOf(link) + 1;
+      moinhoPhoto.alt = 'Foto ' + photoNumber + ' do encontro no Moinho Recife';
+      moinhoPhoto.src = link.href;
+      moinhoViewer.showModal();
+    });
+    moinhoViewer.addEventListener('click', event => {
+      if (event.target === moinhoViewer) moinhoViewer.close();
+    });
+    moinhoViewer.addEventListener('close', () => {
+      moinhoPhoto.removeAttribute('src');
+    });
+
     const root = document.documentElement;
     const progress = document.getElementById('progress');
     const sideProgress = document.getElementById('sideProgress');
